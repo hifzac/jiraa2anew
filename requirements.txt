@@ -1,0 +1,19 @@
+# Core A2A SDK with HTTP server support
+a2a-sdk[http-server]>=0.3.0
+
+# Web framework
+starlette>=0.41.3
+uvicorn>=0.34.0
+sse-starlette>=2.1.3
+
+# Google Gemini AI
+google-genai>=0.3.0
+
+# HTTP client
+httpx>=0.28.1
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Type hints
+typing-extensions>=4.12.0
